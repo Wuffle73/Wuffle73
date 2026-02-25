@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Wuffle73 👋
 
-<!--
-**Wuffle73/Wuffle73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate developer with a diverse skill set spanning across multiple technologies.
 
-Here are some ideas to get you started:
+## 🛠 Top Skills
+- **Languages:** Python, Swift, TypeScript, JavaScript
+- **Tools & Platforms:** Git, GitHub, React, React Native, SwiftUI
+- **Domains:** AI & Computer Vision, Web Applications, Mobile Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Work
+- **[Testing](https://github.com/Wuffle73/Testing)**: My primary monorepo containing a diverse collection of projects ranging from web applications (CityPaws Walks, StatuteShield) to mobile utilities (FramingCheck, 3D-Bouquet) and custom macOS tools.
+- **[desktop-tutorial](https://github.com/Wuffle73/desktop-tutorial)**: Educational repository documenting GitHub Desktop workflows.
+
+## 🌱 Currently Exploring
+Building polished web and mobile applications with cutting-edge tools, advanced UI/UX heuristics, and AI overlays!
+
+---
+*Follow me for more updates on my projects and coding journey!*
